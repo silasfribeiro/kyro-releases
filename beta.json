@@ -1,0 +1,7 @@
+{
+  "versionCode": 67,
+  "versionName": "0.1.67",
+  "url": "https://raw.githubusercontent.com/silasfribeiro/kyro-releases/main/kyro-0.1.67.apk",
+  "sha256": "b9f6de6f8f610ae6b7721a08b81260df251d2db77dce9b405418b278f7954962",
+  "notes": "Diagnóstico em segundo plano: notificação fixa e avisos de motor quente, alternador e falha nova"
+}
